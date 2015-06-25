@@ -28,7 +28,7 @@
 
 При нажатии на F2 выполнить Ctrl+C:
 ```
-[F2 [lctrl[c]c]ctrl
+[F2 [lctrl[c]c]lctrl
 ```
 
 Поменять местами левые Win и Alt:
