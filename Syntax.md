@@ -31,6 +31,11 @@
 [F2 [lctrl[c]c]lctrl
 ```
 
+При отпускании F2 выполнить Ctrl+C:
+```
+]F2 [lctrl[c]c]lctrl
+```
+
 Поменять местами левые Win и Alt:
 ```
 [LWIN [LALT
