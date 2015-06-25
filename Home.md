@@ -1,4 +1,4 @@
 # Teclado
 
-* [Syntax](Syntax)
-* [Key names](Key_names)
+* [Синтаксис](Syntax)
+* [Имена скан-кодов и виртуальных клавиш](Key_names)
