@@ -93,7 +93,7 @@
 |   `KDC`   |   `k5C`   | `RWin`, `RightWin` |
 |   `KDD`   |   `k5D`   | `App`, `Application` |
 |   `K9D`   |   `kA3`   | `RCtrl`, `RightControl` |
-|   `KB7`   |   `k2C`   | `PrtScr`, `PrintScreen`, `PrSc`, `PrtSc`, `PrScr`, `SysReq`, `SysRq` |
+|   `KB7`   |   `k2C`   | `PrtScr`, `PrintScreen`, `PrSc`, `PrtSc`, `PrScr` |
 |   `K46`   |   `k91`   | `Scroll`, `ScrollLock` |
 |   `K45`   |   `k13`   | `Pause`, `Break` |
 |   `KD2`   |   `k2D`   | `Insert` |
@@ -108,7 +108,7 @@
 |   `KCD`   |   `k27`   | `Right`, `RightArrow`, `Rt` |
 |   `KC5`   |   `k90`   | `Num`, `NumLock` |
 |   `KB5`   |   `k6F`   | `NDiv`, `NumDivide`, `NumDiv`, `NDivide` |
-|   `K37`   |   `k6A`   | `NMult`, `NumMultiply`, `NumMult`, `NumMul`, `NMultiply`, `NMul` |
+|   `K37`   |   `k6A`   | `NMult`, `NumMultiply`, `NumMult`, `NMultiply` |
 |   `K4A`   |   `k6D`   | `NMinus`, `NumMinus` |
 |   `K47`   |   `k67`   | `N7`, `Num7`, `NumSeven`, `NSeven` |
 |   `K48`   |   `k68`   | `N8`, `Num8`, `NumEight`, `NEight` |
