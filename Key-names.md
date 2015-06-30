@@ -18,7 +18,7 @@
 
 | скан-код  | вирт. кл. | допустимые имена |
 |:---------:|:---------:|:-----------------|
-|   `K01`   |   `k1B`   | `Esc`, `Escape` |
+|   `K01`   |   `k1B`   | `Escape`, `Esc` |
 |   `K3B`   |   `k70`   | `F1` |
 |   `K3C`   |   `k71`   | `F2` |
 |   `K3D`   |   `k72`   | `F3` |
@@ -44,7 +44,7 @@
 |   `K0B`   |   `k30`   | `D0`, `Zero` |
 |   `K0C`   |   `kBD`   | `Minus` |
 |   `K0D`   |   `kBB`   | `Equals` |
-|   `K0E`   |   `k08`   | `BackSp`, `BackSpace`, `BkSpace`, `BkSp` |
+|   `K0E`   |   `k08`   | `BackSpace`, `BackSp`, `BkSpace`, `BkSp` |
 |   `K0F`   |   `k09`   | `Tab` |
 |   `K10`   |   `k51`   | `Q` |
 |   `K11`   |   `k57`   | `W` |
@@ -56,10 +56,10 @@
 |   `K17`   |   `k49`   | `I` |
 |   `K18`   |   `k4F`   | `O` |
 |   `K19`   |   `k50`   | `P` |
-|   `K1A`   |   `kDB`   | `LBrk`, `LeftBracket`, `LBracket`, `LeftBrk` |
-|   `K1B`   |   `kDD`   | `RBrk`, `RightBracket`, `RBracket`, `RightBrk` |
-|   `K2B`   |   `kDC`   | `BSlash`, `Backslash` |
-|   `K3A`   |   `k14`   | `Caps`, `CapsLock` |
+|   `K1A`   |   `kDB`   | `LeftBracket`, `LBracket`, `LeftBrk`, `LBrk` |
+|   `K1B`   |   `kDD`   | `RightBracket`, `RBracket`, `RightBrk`, `RBrk` |
+|   `K2B`   |   `kDC`   | `Backslash`, `BSlash` |
+|   `K3A`   |   `k14`   | `CapsLock`, `Caps` |
 |   `K1E`   |   `k41`   | `A` |
 |   `K1F`   |   `k53`   | `S` |
 |   `K20`   |   `k44`   | `D` |
@@ -69,10 +69,10 @@
 |   `K24`   |   `k4A`   | `J` |
 |   `K25`   |   `k4B`   | `K` |
 |   `K26`   |   `k4C`   | `L` |
-|   `K27`   |   `kBA`   | `Colon`, `Semicolon` |
-|   `K28`   |   `kDE`   | `Quote`, `Apostrophe` |
+|   `K27`   |   `kBA`   | `Semicolon`, `Colon` |
+|   `K28`   |   `kDE`   | `Apostrophe`, `Quote` |
 |   `K1C`   |   `k0D`   | `Enter`, `Ent` |
-|   `K2A`   |   `kA0`   | `LShift`, `LeftShift` |
+|   `K2A`   |   `kA0`   | `LeftShift`, `LShift` |
 |   `K56`   |   `kE2`   | `Oem102`, `Key102` |
 |   `K2C`   |   `k5A`   | `Z` |
 |   `K2D`   |   `k58`   | `X` |
@@ -84,42 +84,42 @@
 |   `K33`   |   `kBC`   | `Comma` |
 |   `K34`   |   `kBE`   | `Period`, `Dot` |
 |   `K35`   |   `kBF`   | `Divide`, `Div`, `Slash` |
-|   `KB6`   |   `kA1`   | `RShift`, `RightShift` |
-|   `K1D`   |   `kA2`   | `LCtrl`, `LeftCtrl` |
-|   `KDB`   |   `k5B`   | `LWin`, `LeftWin` |
-|   `K38`   |   `kA4`   | `LAlt`, `LeftAlt` |
+|   `KB6`   |   `kA1`   | `RightShift`, `RShift` |
+|   `K1D`   |   `kA2`   | `LeftCtrl`, `LCtrl` |
+|   `KDB`   |   `k5B`   | `LeftWin`, `LWin` |
+|   `K38`   |   `kA4`   | `LeftAlt`, `LAlt` |
 |   `K39`   |   `k20`   | `Space` |
-|   `KB8`   |   `kA5`   | `RAlt`, `RightAlt` |
-|   `KDC`   |   `k5C`   | `RWin`, `RightWin` |
-|   `KDD`   |   `k5D`   | `App`, `Application` |
-|   `K9D`   |   `kA3`   | `RCtrl`, `RightControl` |
-|   `KB7`   |   `k2C`   | `PrtScr`, `PrintScreen`, `PrSc`, `PrtSc`, `PrScr` |
-|   `K46`   |   `k91`   | `Scroll`, `ScrollLock` |
+|   `KB8`   |   `kA5`   | `RightAlt`, `RAlt` |
+|   `KDC`   |   `k5C`   | `RightWin`, `RWin` |
+|   `KDD`   |   `k5D`   | `Application`, `App` |
+|   `K9D`   |   `kA3`   | `RightCtrl`, `RCtrl` |
+|   `KB7`   |   `k2C`   | `PrintScreen`, `PrtScr`, `PrtSc`, `PrScr`, `PrSc` |
+|   `K46`   |   `k91`   | `ScrollLock`, `Scroll` |
 |   `K45`   |   `k13`   | `Pause`, `Break` |
 |   `KD2`   |   `k2D`   | `Insert` |
 |   `KC7`   |   `k24`   | `Home` |
-|   `KC9`   |   `k21`   | `PgUp`, `PageUp` |
+|   `KC9`   |   `k21`   | `PageUp`, `PgUp` |
 |   `KD3`   |   `k2E`   | `Delete`, `Del` |
 |   `KCF`   |   `k23`   | `End` |
-|   `KD1`   |   `k22`   | `PgDown`, `PageDown`, `PgDn`, `PageDn` |
-|   `KC8`   |   `k26`   | `Up`, `UpArrow` |
-|   `KCB`   |   `k25`   | `Left`, `LeftArrow`, `Lf` |
-|   `KD0`   |   `k28`   | `Down`, `DownArrow`, `Dn` |
-|   `KCD`   |   `k27`   | `Right`, `RightArrow`, `Rt` |
-|   `KC5`   |   `k90`   | `Num`, `NumLock` |
-|   `KB5`   |   `k6F`   | `NDiv`, `NumDivide`, `NumDiv`, `NDivide` |
-|   `K37`   |   `k6A`   | `NMult`, `NumMultiply`, `NumMult`, `NMultiply` |
-|   `K4A`   |   `k6D`   | `NMinus`, `NumMinus` |
-|   `K47`   |   `k67`   | `N7`, `Num7`, `NumSeven`, `NSeven` |
-|   `K48`   |   `k68`   | `N8`, `Num8`, `NumEight`, `NEight` |
-|   `K49`   |   `k69`   | `N9`, `Num9`, `NumNine`, `NNine` |
-|   `K4E`   |   `k6B`   | `NPlus`, `NumPlus` |
-|   `K4B`   |   `k64`   | `N4`, `Num4`, `NumFour`, `NFour` |
-|   `K4C`   |   `k65`   | `N5`, `Num5`, `NumFive`, `NFive` |
-|   `K4D`   |   `k66`   | `N6`, `Num6`, `NumSix`, `NSix` |
-|   `K4F`   |   `k61`   | `N1`, `Num1`, `NumOne`, `NOne` |
-|   `K50`   |   `k62`   | `N2`, `Num2`, `NumTwo`, `NTwo` |
-|   `K51`   |   `k63`   | `N3`, `Num3`, `NumThree`, `NThree` |
-|   `K9C`   |   `k0D`   | `NEnter`, `NumEnter`, `NumEnt`, `NEnt` |
-|   `K52`   |   `k60`   | `N0`, `Num0`, `NumZero`, `NZero` |
-|   `K53`   |   `k6E`   | `NDot`, `NumDot`, `NumPeriod`, `NPeriod` |
+|   `KD1`   |   `k22`   | `PageDown`, `PgDown`, `PageDn`, `PgDn` |
+|   `KC8`   |   `k26`   | `UpArrow`, `Up` |
+|   `KCB`   |   `k25`   | `LeftArrow`, `Left`, `Lf` |
+|   `KD0`   |   `k28`   | `DownArrow`, `Down`, `Dn` |
+|   `KCD`   |   `k27`   | `RightArrow`, `Right`, `Rt` |
+|   `KC5`   |   `k90`   | `NumLock`, `Num` |
+|   `KB5`   |   `k6F`   | `NumDivide`, `NumDiv`, `NDivide`, `NDiv` |
+|   `K37`   |   `k6A`   | `NumMultiply`, `NumMult`, `NMultiply`, `NMult` |
+|   `K4A`   |   `k6D`   | `NumMinus`, `NMinus` |
+|   `K47`   |   `k67`   | `Num7`, `N7`, `NumSeven`, `NSeven` |
+|   `K48`   |   `k68`   | `Num8`, `N8`, `NumEight`, `NEight` |
+|   `K49`   |   `k69`   | `Num9`, `N9`, `NumNine`, `NNine` |
+|   `K4E`   |   `k6B`   | `NumPlus`, `NPlus` |
+|   `K4B`   |   `k64`   | `Num4`, `N4`, `NumFour`, `NFour` |
+|   `K4C`   |   `k65`   | `Num5`, `N5`, `NumFive`, `NFive` |
+|   `K4D`   |   `k66`   | `Num6`, `N6`, `NumSix`, `NSix` |
+|   `K4F`   |   `k61`   | `Num1`, `N1`, `NumOne`, `NOne` |
+|   `K50`   |   `k62`   | `Num2`, `N2`, `NumTwo`, `NTwo` |
+|   `K51`   |   `k63`   | `Num3`, `N3`, `NumThree`, `NThree` |
+|   `K9C`   |   `k0D`   | `NumEnter`, `NumEnt`, `NEnter`, `NEnt` |
+|   `K52`   |   `k60`   | `Num0`, `N0`, `NumZero`, `NZero` |
+|   `K53`   |   `k6E`   | `NumPeriod`, `NumDot`, `NPeriod`, `NDot` |
