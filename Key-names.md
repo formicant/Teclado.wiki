@@ -123,15 +123,18 @@
 |   `K9C`   |   `k0D`   | `NumEnter`, `NumEnt`, `NEnter`, `NEnt` |
 |   `K52`   |   `k60`   | `Num0`, `N0`, `NumZero`, `NZero` |
 |   `K53`   |   `k6E`   | `NumPeriod`, `NumDot`, `NPeriod`, `NDot` |
+|           |   `k10`   | `shift` |
+|           |   `k11`   | `ctrl` |
+|           |   `k12`   | `alt` |
 
 ## Имена кнопок мыши
 
 |    кнопка мыши | вирт. кл. | допустимые имена |
 |---------------:|:---------:|:-----------------|
-| левая кнопка   |   `k01`   | `MouseButtonLeft`, `MbLeft`, `MbL` |
-| правая кнопка  |   `k02`   | `MouseButtonRight`, `MbRight`, `MbR` |
+|   левая кнопка |   `k01`   | `MouseButtonLeft`, `MbLeft`, `MbL` |
+|  правая кнопка |   `k02`   | `MouseButtonRight`, `MbRight`, `MbR` |
 | средняя кнопка |   `k04`   | `MouseButtonMiddle`, `MbMiddle`, `MbM` |
-| кнопка X1      |   `k05`   | `MouseButtonX1`, `MbX1` |
-| кнопка X2      |   `k06`   | `MouseButtonX2`, `MbX2` |
+|      кнопка X1 |   `k05`   | `MouseButtonX1`, `MbX1` |
+|      кнопка X2 |   `k06`   | `MouseButtonX2`, `MbX2` |
 | колёсико вверх |           | `MouseWheelUp`, `MwUp` |
-| колёсико вниз  |           | `MouseWheelDown`, `MwDown`, `MwDn` |
+|  колёсико вниз |           | `MouseWheelDown`, `MwDown`, `MwDn` |
