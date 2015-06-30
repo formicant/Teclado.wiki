@@ -42,8 +42,8 @@
 |   `K09`   |   `k38`   | `Digit8`, `D8`, `Eight` |
 |   `K0A`   |   `k39`   | `Digit9`, `D9`, `Nine` |
 |   `K0B`   |   `k30`   | `Digit0`, `D0`, `Zero` |
-|   `K0C`   |   `kBD`   | `Minus` |
-|   `K0D`   |   `kBB`   | `Equals` |
+|   `K0C`   |   `kBD`   | `Minus`, `Hyphen` |
+|   `K0D`   |   `kBB`   | `Equals`, `Plus` |
 |   `K0E`   |   `k08`   | `BackSpace`, `BackSp`, `BkSpace`, `BkSp` |
 |   `K0F`   |   `k09`   | `Tab` |
 |   `K10`   |   `k51`   | `Q` |
