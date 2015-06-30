@@ -32,16 +32,16 @@
 |   `K57`   |   `k7A`   | `F11` |
 |   `K58`   |   `k7B`   | `F12` |
 |   `K29`   |   `kC0`   | `Grave`, `Backtick` |
-|   `K02`   |   `k31`   | `D1`, `One` |
-|   `K03`   |   `k32`   | `D2`, `Two` |
-|   `K04`   |   `k33`   | `D3`, `Three` |
-|   `K05`   |   `k34`   | `D4`, `Four` |
-|   `K06`   |   `k35`   | `D5`, `Five` |
-|   `K07`   |   `k36`   | `D6`, `Six` |
-|   `K08`   |   `k37`   | `D7`, `Seven` |
-|   `K09`   |   `k38`   | `D8`, `Eight` |
-|   `K0A`   |   `k39`   | `D9`, `Nine` |
-|   `K0B`   |   `k30`   | `D0`, `Zero` |
+|   `K02`   |   `k31`   | `Digit1`, `D1`, `One` |
+|   `K03`   |   `k32`   | `Digit2`, `D2`, `Two` |
+|   `K04`   |   `k33`   | `Digit3`, `D3`, `Three` |
+|   `K05`   |   `k34`   | `Digit4`, `D4`, `Four` |
+|   `K06`   |   `k35`   | `Digit5`, `D5`, `Five` |
+|   `K07`   |   `k36`   | `Digit6`, `D6`, `Six` |
+|   `K08`   |   `k37`   | `Digit7`, `D7`, `Seven` |
+|   `K09`   |   `k38`   | `Digit8`, `D8`, `Eight` |
+|   `K0A`   |   `k39`   | `Digit9`, `D9`, `Nine` |
+|   `K0B`   |   `k30`   | `Digit0`, `D0`, `Zero` |
 |   `K0C`   |   `kBD`   | `Minus` |
 |   `K0D`   |   `kBB`   | `Equals` |
 |   `K0E`   |   `k08`   | `BackSpace`, `BackSp`, `BkSpace`, `BkSp` |
