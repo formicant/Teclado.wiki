@@ -103,7 +103,7 @@
 |   `KCF`   |   `k23`   | `End` |
 |   `KD1`   |   `k22`   | `PageDown`, `PgDown`, `PageDn`, `PgDn` |
 |   `KC8`   |   `k26`   | `UpArrow`, `Up` |
-|   `KCB`   |   `k25`   | `LeftArrow`, `Left`, `Lf` |
+|   `KCB`   |   `k25`   | `LeftArrow`, `Left`, `Lf`, `Lt` |
 |   `KD0`   |   `k28`   | `DownArrow`, `Down`, `Dn` |
 |   `KCD`   |   `k27`   | `RightArrow`, `Right`, `Rt` |
 |   `KC5`   |   `k90`   | `NumLock`, `Num` |
