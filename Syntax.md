@@ -194,10 +194,10 @@
 Если таблица находится внутри другой таблицы, ко всем её элементам применяется условие первого столбца внешней таблицы, а условия остальных столбцов игнорируются.
 ```
 ==  .Cond1 .Cond2
-[1  ¡      ¿         / .Cond1[1 ¡         .Cond2[1 ¿
+[D1 ¡      ¿          / .Cond1[1 ¡         .Cond2[1 ¿
 =   .Greek .Georgian
-[A  α      ა         / .Cond1.Greek[A α   .Cond1.Georgian[A ა
-[B  β      ბ         / .Cond1.Greek[B β   .Cond1.Georgian[B ბ
+[A  α      ა          / .Cond1.Greek[A α   .Cond1.Georgian[A ა
+[B  β      ბ          / .Cond1.Greek[B β   .Cond1.Georgian[B ბ
 ```
 
 ## Специальные параметры
