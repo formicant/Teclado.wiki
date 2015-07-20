@@ -198,6 +198,7 @@
 =   .Greek .Georgian
 [A  α      ა          / .Cond1.Greek[A α   .Cond1.Georgian[A ა
 [B  β      ბ          / .Cond1.Greek[B β   .Cond1.Georgian[B ბ
+==
 ```
 
 ## Специальные параметры
