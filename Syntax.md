@@ -244,9 +244,7 @@
 * [*Условие*⁺` `]`@`*ПутьФайла*
 включает содержимое файла по указанному пути, добавляя к каждому правилу этого файла указанный набор условий.
 
-Например,
-
-файл *Diacritics.teclado*
+Например, файл *Diacritics.teclado*
 ```
 =      +RAlt
 [Quote {301} / acute
@@ -257,7 +255,7 @@
 -.combine+RAlt[Esc [.combine
 +.combine+RAlt[Esc ].combine
 ```
-файл *CombineDiacritics.teclado*
+и файл *CombineDiacritics.teclado*
 ```
 / Combining → precombined
 'a{301} á
