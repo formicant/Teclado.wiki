@@ -238,3 +238,45 @@
 
 +shift+alt[Esc ]!run / Выход из программы по Shift+Alt+Esc
 ```
+
+## Подключение файлов
+
+* [*Условие*⁺` `]`@`*ПутьФайла*
+включает содержимое файла по указанному пути, добавляя к каждому правилу этого файла указанный набор условий.
+
+Например,
+
+файл *Diacritics.teclado*
+```
+=      +RAlt
+[Quote {301} / acute
+[Colon {300} / grave
+=
+.combine @CombineDiacritics.teclado
+
+-.combine+RAlt[Esc [.combine
++.combine+RAlt[Esc ].combine
+```
+файл *CombineDiacritics.teclado*
+```
+/ Combining → precombined
+'a{301} á
+'a{300} à
+'o{301} ó
+'o{300} ò
+```
+
+эквивалентны файлу
+```
+=      +RAlt
+[Quote {301} / acute
+[Colon {300} / grave
+=
+.combine'a{301} á
+.combine'a{300} à
+.combine'o{301} ó
+.combine'o{300} ò
+
+-.combine+RAlt[Esc [.combine
++.combine+RAlt[Esc ].combine
+```
