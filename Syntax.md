@@ -194,11 +194,11 @@
 
 Если таблица находится внутри другой таблицы, ко всем её элементам применяется условие первого столбца внешней таблицы, а условия остальных столбцов игнорируются.
 ```
-==  .Cond1 .Cond2
-[D1 ¡      ¿          / .Cond1[D1  ¡        .Cond2[D1  ¿
-=   .Greek .Georgian
-[A  α      ა          / .Cond1.Greek[A  α   .Cond1.Georgian[A  ა
-[B  β      ბ          / .Cond1.Greek[B  β   .Cond1.Georgian[B  ბ
+==  .RAlt  .RCtrl     / внешняя таблица
+[D1 ¡      ¿          / .RAlt[D1  ¡         .RCtrl[D1  ¿
+=   .Greek .Georgian  / внутренняя таблица
+[A  α      ა          / .RAlt.Greek[A  α    .RAlt.Georgian[A  ა
+[B  β      ბ          / .RAlt.Greek[B  β    .RAlt.Georgian[B  ბ
 ==
 ```
 
@@ -258,7 +258,7 @@
 ```
 и файл *CombineDiacritics.teclado*
 ```
-/ Combining → precombined
+/ combining → precombined
 'a{301} á
 'a{300} à
 'o{301} ó
