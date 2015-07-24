@@ -195,10 +195,10 @@
 Если таблица находится внутри другой таблицы, ко всем её элементам применяется условие первого столбца внешней таблицы, а условия остальных столбцов игнорируются.
 ```
 ==  .RAlt  .RCtrl     / внешняя таблица
-[D1 ¡      ¿          / .RAlt[D1  ¡         .RCtrl[D1  ¿
+[D1 ¡      ¿          /   .RAlt[D1  ¡         .RCtrl[D1  ¿
 =   .Greek .Georgian  / внутренняя таблица
-[A  α      ა          / .RAlt.Greek[A  α    .RAlt.Georgian[A  ა
-[B  β      ბ          / .RAlt.Greek[B  β    .RAlt.Georgian[B  ბ
+[A  α      ა          /   .RAlt.Greek[A  α    .RAlt.Georgian[A  ა
+[B  β      ბ          /   .RAlt.Greek[B  β    .RAlt.Georgian[B  ბ
 ==
 ```
 
